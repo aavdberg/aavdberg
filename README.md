@@ -54,5 +54,5 @@
 <hr />
 
 <p align="center">
-  <sub>Last refreshed: Wednesday, 16 December 2026 at 07:16 CET · Generated from <a href="./main.mustache">main.mustache</a>.</sub>
+  <sub>Last refreshed: Wednesday, 16 December 2026 at 10:11 CET · Generated from <a href="./main.mustache">main.mustache</a>.</sub>
 </p>
